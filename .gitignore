@@ -1,0 +1,6 @@
+veri/
+*.pt
+*.npz
+*.zip
+__pycache__/
+desktop.ini
